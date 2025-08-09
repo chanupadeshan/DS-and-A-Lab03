@@ -1,0 +1,3 @@
+# K-means Clustering
+
+K-means clustering is a popular unsupervised machine learning algorithm used for partitioning a dataset into a set of k groups (or clusters), where k is a user-defined parameter. The algorithm works by iteratively assigning each data point to the nearest cluster centroid and then recalculating the centroids based on the new assignments. This process continues until the cluster assignments no longer change, or a maximum number of iterations is reached. The goal is to minimize the within-cluster sum of squares (WCSS), which measures the compactness of the clusters. The algorithm is widely used in various applications, such as customer segmentation, image compression, and anomaly detection.
